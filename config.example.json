@@ -1,0 +1,23 @@
+{
+  "host": "127.0.0.1",
+  "port": 4002,
+  "client_id": 17,
+  "paper_account": "",
+  "budget_eur": 1000,
+  "max_trade_eur": 50,
+  "daily_loss_eur": 50,
+  "max_trades": 3,
+  "symbols": [
+    "DAX",
+    "SPX",
+    "NDX",
+    "XAUUSD",
+    "VIX"
+  ],
+  "mode": "observe",
+  "technical_fallback": false,
+  "reconnect_seconds": 30,
+  "max_external_age_seconds": 900,
+  "stop_loss_pct": 20,
+  "take_profit_pct": 40
+}
