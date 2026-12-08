@@ -1,0 +1,16 @@
+config.json
+.env
+.env.*
+.mobile_token
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.db-*
+*.sqlite*
+*.log
+*.lock
+PAUSE_ENTRIES*
+ENTRY_SCHEDULE_START
+STOP
+.vscode/

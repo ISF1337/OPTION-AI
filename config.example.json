@@ -8,10 +8,12 @@
   "daily_loss_eur": 50,
   "max_trades": 3,
   "symbols": [
-    "DAX",
     "SPX",
     "NDX",
     "XAUUSD",
+    "ANT",
+    "NVDA",
+    "AMD",
     "VIX"
   ],
   "mode": "observe",
